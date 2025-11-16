@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.env/
+.venv/
+ENV/
+venv/
+
+# VSCode local settings
+.vscode/
+
+# Trae workspace
+.trae/
+
+# Node artifacts
+landing-page/node_modules/
+landing-page/dist/
+landing-page/.vite/
+
+# Other
+OmniScope/
+*.log
